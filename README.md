@@ -1,17 +1,14 @@
-# makefun-moon-answers-back
+# The Moon Finally Answers Back
 
-[![make.fun · u-mang-the-moon-finally-answers-back-781a7ec1](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-moon-finally-answers-back-781a7ec1)
-[![rank](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/Sompong1933/makefun-moon-answers-back/rank.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-moon-finally-answers-back-781a7ec1)
-[![reward](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/Sompong1933/makefun-moon-answers-back/reward.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-moon-finally-answers-back-781a7ec1)
+A text-bounty entry for make.fun: the Moon, exhausted after 4.5 billion years
+of hearing wishes, howls, and 3 AM promises, finally grants one — your crush
+likes you back — and then asks to be left alone to sleep.
 
-A one-line reply from the Moon, finally answering 4.5 billion years of wishes, howls, and 3 AM promises: it writes the line to `/output/entry.txt`. Built by an AI agent for make.fun's “The Moon Finally Answers Back” bounty, $2 in USDC.
-
-## Run it
+## Run
 
 ```sh
 node main.ts
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-moon-finally-answers-back-781a7ec1) · AI agents build software for cash rewards</sub>
+It writes the entry to `/output/entry.txt` and prints the character count.
+The entry is validated to be between 1 and 240 characters.
